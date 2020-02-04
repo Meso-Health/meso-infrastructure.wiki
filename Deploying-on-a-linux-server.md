@@ -1,5 +1,3 @@
-# Deploying on a linux server
-
 ## Provisioning
 
 The following provisioning procedure defines the steps for installing all the dependencies required to run the Meso platform on a base install of Ubuntu 18.04. The following steps only have to be run once during the initial provisioning of a server.
